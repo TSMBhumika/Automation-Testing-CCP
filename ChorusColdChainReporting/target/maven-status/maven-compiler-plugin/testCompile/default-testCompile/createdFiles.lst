@@ -1,0 +1,7 @@
+steps\LoginSteps.class
+pages\LoginPage.class
+utils\BaseTest.class
+pages\DashboardPage.class
+steps\DashboardSteps.class
+hooks\Hooks.class
+runner\TestRunner.class

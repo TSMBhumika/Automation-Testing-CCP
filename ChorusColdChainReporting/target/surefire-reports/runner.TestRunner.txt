@@ -1,0 +1,9 @@
+-------------------------------------------------------------------------------
+Test set: runner.TestRunner
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 71.636 s <<< FAILURE! - in runner.TestRunner
+Dashboard Filters Functionality.User applies filters and views report on dashboard page  Time elapsed: 70.541 s  <<< ERROR!
+java.lang.RuntimeException: Website is not accessible. Please check your internet connection or try again later.
+	at steps.DashboardSteps.user_is_on_dashboard_page(DashboardSteps.java:21)
+	at ✽.User is on the dashboard page(file:///E:/ChorusColdChainReporting/src/test/resources/features/dashboard.feature:5)
+
